@@ -7,7 +7,7 @@
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2311131a'/%3E%3Crect x='10' y='10' width='20' height='20' rx='5' fill='%232e6bff'/%3E%3Crect x='34' y='10' width='20' height='20' rx='5' fill='%23ffffff'/%3E%3Crect x='10' y='34' width='20' height='20' rx='5' fill='%23ffffff'/%3E%3Crect x='34' y='34' width='20' height='20' rx='5' fill='%23f0413e'/%3E%3C/svg%3E" />
     <meta
       name="description"
-      content="Flip white tiles, uncover hidden shapes, trigger chain reactions, and outsmart your opponent in Chroma Flip."
+      content="Flip white tiles, uncover hidden shapes, beat 100 levels, and challenge friends online in Classic, Five Plays, or Elite."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -198,9 +198,22 @@
         margin: 0 0 16px;
       }
 
+      .section-note {
+        margin: -8px 0 16px;
+        font-size: 14px;
+        color: var(--muted);
+      }
+
       .grid-2 {
         display: grid;
         grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+        margin-bottom: 44px;
+      }
+
+      .grid-3 {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
         gap: 14px;
         margin-bottom: 44px;
       }
@@ -212,9 +225,35 @@
         padding: 20px;
       }
 
+      .card-wide {
+        grid-column: 1 / -1;
+      }
+
+      .card-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        margin-bottom: 6px;
+      }
+
       .card h3 {
         margin: 0 0 6px;
         font-size: 17px;
+      }
+
+      .card-head h3 {
+        margin: 0;
+      }
+
+      .badge {
+        font-size: 12px;
+        font-weight: 600;
+        padding: 3px 9px;
+        border-radius: 999px;
+        border: 1px solid var(--border);
+        color: var(--muted);
+        white-space: nowrap;
       }
 
       .card p {
@@ -311,7 +350,8 @@
         .hero {
           grid-template-columns: 1fr;
         }
-        .grid-2 {
+        .grid-2,
+        .grid-3 {
           grid-template-columns: 1fr;
         }
         .shapes {
@@ -324,15 +364,15 @@
     <div class="wrap">
       <header>
         <a class="brand" href="/">Chroma Flip</a>
-        <span class="by">by TechScope Solutions</span>
+        <span class="by">by TechScope Solutions · v1.2</span>
       </header>
 
       <section class="hero">
         <div>
           <h1>Flip tiles.<br />Own the board.</h1>
           <p class="lead">
-            A fast, tactical tile-flipping game packed with hidden shapes,
-            explosive chain reactions, and four ways to play.
+            A fast, tactical tile-flipping game with hidden shapes, explosive
+            chain reactions, 100 levels, and online play.
           </p>
           <div class="actions">
             <a
@@ -358,7 +398,7 @@
         </div>
       </section>
 
-      <h2>Four ways to play</h2>
+      <h2>Five ways to play</h2>
       <section class="grid-2">
         <article class="card">
           <h3><span class="mode-tag" style="background: var(--blue)"></span>Classic</h3>
@@ -384,13 +424,54 @@
         <article class="card">
           <h3><span class="mode-tag" style="background: var(--orange)"></span>Online</h3>
           <p>
-            Create a match, share your room code, and battle a friend turn by
-            turn from anywhere. No account required.
+            Pick <strong>Classic</strong>, <strong>Five Plays</strong>, or
+            <strong>Elite</strong>, share your room code, and battle a friend
+            turn by turn from anywhere. No account required.
+          </p>
+        </article>
+        <article class="card card-wide">
+          <div class="card-head">
+            <h3><span class="mode-tag" style="background: var(--pink)"></span>Levels</h3>
+            <span class="badge">100 levels</span>
+          </div>
+          <p>
+            Work through 100 levels with growing boards, solo target rounds,
+            computer-first challenges, single-tile finishes, and shape pools
+            where every pick counts. Replay cleared levels anytime in
+            collapsible groups of 10.
+          </p>
+        </article>
+      </section>
+
+      <h2>New in Levels (v1.2)</h2>
+      <section class="grid-3">
+        <article class="card">
+          <h3>Countdown clock</h3>
+          <p>
+            Beat a per-turn timer from 10 seconds down to 5 against the
+            computer, or finish solo target boards in 45–60 seconds.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Stone tiles</h3>
+          <p>
+            Irremovable tiles blended with a player's colour. They can start on
+            the board or turn up underneath during a chain reaction.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Coloured shape</h3>
+          <p>
+            A glowing shape in your own colour that can be dropped on any tile
+            on the board — even one already claimed — except stone.
           </p>
         </article>
       </section>
 
       <h2>Six shapes</h2>
+      <p class="section-note">
+        View every pattern anytime from the dedicated <strong>Shapes</strong> tab in the app.
+      </p>
       <section class="shapes">
         <div class="shape-item">
           <div class="mini-grid">
